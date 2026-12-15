@@ -1,6 +1,6 @@
 // LIFE CITY service worker (generated at build)
-const CACHE = 'lifecity-d36af5a1e2';
-const FILES = ["./","index.html","manifest.webmanifest","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","assets/index-CTJmE6dD.js","assets/drive-Dblw0Agg.js","assets/index-C8T2PTcP.css"];
+const CACHE = 'lifecity-8a17040164';
+const FILES = ["./","index.html","manifest.webmanifest","favicon.svg","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","assets/index-B3Anzyvc.js","assets/drive-DOaFamzp.js","assets/index-D6CAL798.css"];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith('lifecity-') && k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', (e) => {
