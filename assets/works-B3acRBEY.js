@@ -1,0 +1,1 @@
+import{Kr as e}from"./city-C4tONzT0.js";var t=(t,n)=>e()===`en`?n:t;export{t};
