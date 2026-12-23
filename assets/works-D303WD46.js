@@ -1,1 +1,0 @@
-import{Kr as e}from"./city-Cbmp7gNI.js";var t=(t,n)=>e()===`en`?n:t;export{t};
