@@ -363,3 +363,10 @@ SOFTWARE.
 https://voicevox.hiroshiba.jp/
 ------------------------------------------------------------------------
 VOICEVOX:雀松朱司
+
+========================================================================
+救助ヘリの無線の声 / Radio voice of the rescue helicopter
+------------------------------------------------------------------------
+VOICEVOX Nemo（男声1）
+https://voicevox.hiroshiba.jp/nemo/
+利用規約: https://voicevox.hiroshiba.jp/nemo/term/
