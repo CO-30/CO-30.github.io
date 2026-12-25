@@ -1,6 +1,7 @@
 {
   "name": "LIFE CITY",
   "short_name": "LIFE CITY",
+  "id": "/",
   "description": "学ぶ。働く。建てる。暮らす。街と一緒に成長する。",
   "lang": "ja",
   "start_url": "./",
