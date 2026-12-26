@@ -1,4 +1,0 @@
-import{C as e,Sn as t,hn as n,tt as r}from"./three.core-BK7J5hfN.js";var i=256;function a(){let a=new Uint8Array(i*i*2),o=20261219;for(let e=0;e<a.length;e++)o=Math.imul(o,1664525)+1013904223>>>0,a[e]=o>>>24;let s=new e(a,i,i,n);return s.wrapS=s.wrapT=t,s.minFilter=s.magFilter=r,s.needsUpdate=!0,s}var o={value:a()},s=`
-uniform sampler2D grainT;
-float vn(vec2 q){ vec2 i = floor(q), f = fract(q); f = f * f * (3. - 2. * f); return texture2D(grainT, (i + f + .5) / 256.).r; }
-float h21(vec2 i){ return texture2D(grainT, (floor(i) + .5) / 256.).g; }`,c=new Set,l=!1,u=()=>l;function d(e){return e.defines??(e.defines={}),l&&(e.defines.LITE=1),c.add(e),e.addEventListener(`dispose`,()=>c.delete(e)),e}function f(e){if(e!==l){l=e;for(let t of c)e?t.defines.LITE=1:delete t.defines.LITE,t.needsUpdate=!0}}export{d as a,f as i,o as n,u as r,s as t};
