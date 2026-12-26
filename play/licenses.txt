@@ -382,3 +382,9 @@ VOICEVOX Nemo
 VOICEVOX Nemo（男声1）
 https://voicevox.hiroshiba.jp/nemo/
 利用規約: https://voicevox.hiroshiba.jp/nemo/term/
+
+========================================================================
+実在の組織との関係について / Real organizations
+------------------------------------------------------------------------
+「警視庁」などの名前と、車・ヘリコプター・しるしの絵は、ゲームのための作り物です。実在の警視庁・警察とは関係がなく、公認・監修・協力を受けたものではありません。
+The police in this game are made up. This game is not connected with, or approved by, the Metropolitan Police Department.
