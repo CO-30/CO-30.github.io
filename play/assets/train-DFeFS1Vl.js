@@ -1,1 +1,0 @@
-var e=new URL(`cook-BCqZLKHD.webp`,import.meta.url).href,t=new URL(`train-Cbqti3zh.webp`,import.meta.url).href;export{e as n,t};
