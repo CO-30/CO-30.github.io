@@ -1,1 +1,0 @@
-var e=(e=!1)=>!e,t=(e,t=!1)=>t?[]:e,n=(e,t=!1)=>t?`https://co-30.github.io/`:e;export{e as n,t as r,n as t};
