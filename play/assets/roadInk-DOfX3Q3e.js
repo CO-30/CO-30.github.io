@@ -1,0 +1,1 @@
+import{jr as e}from"./city-DD0k-f7M.js";import{T as t}from"./buildings-ey5FCrOP.js";function n(n,r,i){if(e.curved(r)){n.save(),n.strokeStyle=n.fillStyle,n.lineWidth=i,n.lineJoin=`round`,n.beginPath();for(let t=0;t<=1.001;t+=.25){let a=e.on(r,t);t?n.lineTo(a.x*i,a.z*i):n.moveTo(a.x*i,a.z*i)}n.stroke(),n.restore()}else{let e=t(r);n.fillRect(e.x*i,e.z*i,i+.5,i+.5)}}export{n as t};
