@@ -1,1 +1,0 @@
-import{a as e}from"./i18n-Bbpf3u_3.js";var t=(t,n)=>e()===`en`?n:t;export{t};
