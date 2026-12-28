@@ -372,9 +372,10 @@ VOICEVOX Nemo
 
 ========================================================================
 ロケット打ち上げの無線と放送の声 / Voices of the rocket launch
-https://voicevox.hiroshiba.jp/nemo/
+https://huggingface.co/hexgrad/Kokoro-82M
 ------------------------------------------------------------------------
-VOICEVOX Nemo
+Kokoro-82M (hexgrad) — Apache License 2.0
+https://www.apache.org/licenses/LICENSE-2.0
 
 ========================================================================
 警察ヘリの無線の声 / Radio voices of the police helicopter
