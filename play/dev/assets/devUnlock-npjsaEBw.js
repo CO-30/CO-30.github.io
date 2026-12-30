@@ -1,0 +1,1 @@
+var e=`lifecity.dev.unlockAll`,t=!1,n=!1,r=()=>t,i=()=>t||n;function a(n,r){t=n,r&&(t?r.setItem(e,`1`):r.removeItem(e))}function o(r){t=r.getItem(e)===`1`,n=r.getItem(`lifecity.dev.jobs`)===`1`}export{a as i,r as n,o as r,i as t};
