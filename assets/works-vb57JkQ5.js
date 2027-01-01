@@ -1,0 +1,1 @@
+import{a as e}from"./i18n-BceWUf8U.js";var t=(t,n)=>e()===`en`?n:t;export{t};
