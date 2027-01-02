@@ -1,0 +1,1 @@
+import{t as e}from"./catalog-lczumZGB.js";import{a as t}from"./i18n-CTZvLonI.js";var n=null,r=e=>{n=e};function i(r){if(t()===`en`&&n)return n[r];let i=e[r];return{name:i.name,effect:i.effect,why:i.why}}var a=e=>i(e).name,o=e=>t()===`en`?`${e} Sta.`:`${e}駅`;export{o as i,a as n,i as r,r as t};
